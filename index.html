@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>@mazon - Gaming Laptops</title>
+  <link rel="stylesheet" href="./style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+<!-- Amazon-Style Header -->
+<nav class="navbar navbar-expand-lg navbar-main py-2">
+  <div class="container-fluid position-relative">
+    <a class="navbar-brand ms-4 me-3 " href="#">Azone</a>
+    <div class="d-none d-lg-flex flex-column me-4">
+      <small class="text-white-50">Deliver to kozhikode</small>
+      <span class="fw-bold"><i class="bi bi-geo-alt"></i> Update location</span>
+    </div>
+    <form class="d-flex search-bar flex-grow-1 mx-2">
+      <select class="form-select" style="max-width: 70px;">
+        <option selected>All</option>
+      </select>
+      <input class="form-control " type="search" placeholder="watch for mens" >
+      <button class="btn btn-warning" type="submit"><i class="bi bi-search"></i></button>
+    </form>   
+    <div class="d-flex align-items-center text-white">
+      <div class="text-white mx-2 d-none d-lg-block">
+          <img src="https://flagcdn.com/w20/in.png" alt="IN"> EN
+      </div>
+      <div class="me-3 text-center">
+        <small>Hello, Sign in</small><br>
+        <span class="fw-bold">Account & Lists</span>
+      </div>
+      <div class="me-3 text-center">
+        <small>Returns</small><br>
+        <span class="fw-bold">& Orders</span>
+      </div>
+      <div class="text-center">
+        <i class="bi bi-cart fs-4"></i>
+        <span class="fw-bold">Cart</span>
+      </div>
+    </div>
+  </div>
+</nav>
+ <nav class="navbar navbar-expand-lg sub-navbar">
+        <div class="container-fluid">
+            <button class="btn text-white d-flex align-items-center">
+            <i class="bi bi-list fs-5 me-2"></i> All
+            </button>
+
+            <button class="navbar-toggler text-white" type="button" data-bs-toggle="collapse" data-bs-target="#subNavbar">
+            <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="subNavbar">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                <li class="nav-item"><a class="nav-link" href="#">Fresh</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">MX Player</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Sell</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Bestsellers</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Today's Deals</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Mobiles</a></li>
+                <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Prime</a>
+                <ul class="dropdown-menu">
+                    <li><a class="dropdown-item" href="#">Join Prime</a></li>
+                    <li><a class="dropdown-item" href="#">Prime Video</a></li>
+                </ul>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="#">Customer Service</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Electronics</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Fashion</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">New Releases</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Home & Kitchen</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">Amazon Pay</a></li>
+            </ul>
+            </div>
+        </div>
+</nav>
+
+<!-- Main Layout -->
+<div class="container-fluid mt-3">
+  <div class="row">
+    <div class="col-md-2 sidebar p-3">
+        <h6>Brands</h6>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="brand1">
+          <label class="form-check-label" for="brand1">Titan</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="brand2">
+          <label class="form-check-label" for="brand2">Fastrack</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="brand3">
+          <label class="form-check-label" for="brand3">Casio</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="brand4">
+          <label class="form-check-label" for="brand4">Sonata</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="brand5">
+          <label class="form-check-label" for="brand5">Fossil</label>
+        </div>
+
+        <div class="price-range">
+          <h6>Price</h6>
+          <ul class="list-unstyled">
+            <li>Up to ₹1,300</li>
+            <li>₹ 1,300 – ₹4,400</li>
+            <li>₹4,400 – ₹7,200</li>
+            <li>Over ₹7,200</li>
+          </ul>
+        </div>
+        <div class="deals">
+          <h6>Deals & Discounts</h6>
+          <li>All Discounts</li>
+          <li>Todays Deals</li>
+        </div><br>
+        
+        <h6>Amazon Fashion</h6>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="">
+          <label class="form-check-label" for="">Top Brands</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="">
+          <label class="form-check-label" for="">Made for Amazon</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="">
+          <label class="form-check-label" for="">Premium Brands</label>
+        </div><br>
+
+        <h6>Brand Materials</h6>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="">
+          <label class="form-check-label" for="">Stainless Steel</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="">
+          <label class="form-check-label" for="">Leather</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="">
+          <label class="form-check-label" for="">Silicon</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="">
+          <label class="form-check-label" for="">Ceramic</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="">
+          <label class="form-check-label" for="">Nylon</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="">
+          <label class="form-check-label" for="">Plastic</label>
+        </div><br>
+         <h6>Features</h6>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="">
+          <label class="form-check-label" for="">Alarm</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="">
+          <label class="form-check-label" for="">Calender</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="">
+          <label class="form-check-label" for="">Stop Watch</label>
+        </div>
+        <div class="form-check">
+          <input class="form-check-input" type="checkbox" id="">
+          <label class="form-check-label" for="">Activity Tracker</label>
+        </div>
+      </div>
+
+    <!-- Products Section -->
+    <div class="col-lg-9">
+
+      <!-- Sort Dropdown -->
+      <div class="d-flex justify-content-end mb-3 mt-3">
+        <select class="form-select w-auto">
+          <option selected>Featured</option>
+          <option value="1">Price: Low to High</option>
+          <option value="2">Price: High to Low</option>
+          <option value="3">Newest Arrivals</option>
+        </select>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="row g-3">
+        <div class="col-6 col-md-4">
+          <div class="card product-box">
+            <img src="./assets/61u80FL9BVL._AC_UL480_FMwebp_QL65_.webp" class="card-img-top img-fluid" alt="Laptop 1">
+            <div class="card-body">
+               <h6>Noise</h6>
+              <p>Noise Twist Round dial Smart Watch with Bluetooth Calling...</p>
+                <div class="rating">
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star-half-alt"></i>
+                  <i class="fa fa-star-o"></i>
+                  <span>(5,890)</span>
+                </div>
+                <p class="deal">Limited time deal</p>
+                <p class="price">₹1,399 <span class="old-price">₹4,999</span><span class="offer"> (72% off)</span></p>
+                <button class="btn btn-warning w-100">Add to cart</button>
+            </div>
+          </div>
+        </div>
+             <div class="col-6 col-md-4">
+          <div class="card product-box">
+            <img src="./assets/41GxkSF3MSL._AC_UL480_FMwebp_QL65_.webp" class="card-img-top img-fluid" alt="Laptop 1">
+            <div class="card-body">
+               <h6>Shocknshop</h6>
+              <p>Shocknshop Minimalist Creative Design Analog Full Black Chain...</p>
+                <div class="rating">
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star-half-alt"></i>
+                  <i class="fa fa-star-o"></i>
+                  <span>(1)</span>
+                </div>
+                <p class="deal">Limited time deal</p>
+                <p class="price">₹399 <span class="old-price">₹1,999</span><span class="offer"> (75% off)</span></p>
+                <button class="btn btn-warning w-100">Add to cart</button>  
+            </div>
+          </div>
+        </div>
+         <div class="col-6 col-md-4">
+          <div class="card product-box">
+            <img src="./assets/watch3.webp" class="card-img-top img-fluid" alt="Laptop 1">
+            <div class="card-body">
+               <h6>Casio</h6>
+              <p>Casio Vintage A-158WA-1Q Digital Grey Dial Unisex Watch Silver ...</p>
+                <div class="rating">
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star-half-alt"></i>
+                  <i class="fa fa-star-o"></i>
+                  <span>(15,890)</span>
+                </div>
+                <p class="deal">Limited time deal</p>
+                <p class="price">₹1,695 <span class="old-price">₹4,999</span><span class="offer"> (63% off)</span></p>
+                <button class="btn btn-warning w-100">Add to cart</button>
+            </div>
+          </div>
+        </div>
+         <div class="col-6 col-md-4">
+          <div class="card product-box">
+            <img src="./assets/watch4.webp" class="card-img-top img-fluid" alt="Laptop 1">
+            <div class="card-body">
+               <h6>Progalaxy</h6>
+              <p>Progalaxy Men Classic White Dial Analog...</p>
+                <div class="rating">
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star-half-alt"></i>
+                  <i class="fa fa-star-o"></i>
+                  <span>(19)</span>
+                </div>
+                <p class="price">₹499 <span class="old-price">₹2,149</span><span class="offer"> (77% off)</span></p>
+                <button class="btn btn-warning w-100">Add to cart</button>
+            </div>
+          </div>
+        </div>
+         <div class="col-6 col-md-4">
+          <div class="card product-box">
+            <img src="./assets/watch5.webp" class="card-img-top img-fluid" alt="Laptop 1">
+            <div class="card-body">
+               <h6>Fastrack</h6>
+              <p>Fastrack Oceanyx - Ceramic Quartz Green...</p>
+                <div class="rating">
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star-half-alt"></i>
+                  <i class="fa fa-star-o"></i>
+                  <span>(7,895)</span>
+                </div>
+                <p class="price">₹8,995 <span class="old-price">₹12,999</span><span class="offer"> (41% off)</span></p>
+                <button class="btn btn-warning w-100">Add to cart</button>
+            </div>
+          </div>
+        </div>
+         <div class="col-6 col-md-4">
+          <div class="card product-box">
+            <img src="./assets/watch6.webp" class="card-img-top img-fluid" alt="Laptop 1">
+            <div class="card-body">
+              <h6>Daniel Hechter</h6>
+              <p>Daniel Hechter Paris Bercy Collection Modern Multi Functional...</h6>
+                <div class="rating">
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star"></i>
+                  <i class="fa fa-star-half-alt"></i>
+                  <i class="fa fa-star-o"></i>
+                  <span>(98)</span>
+                </div>
+                <p class="price">₹2,905 <span class="old-price">₹5,450</span><span class="offer"> (49% off)</span></p>
+                <button class="btn btn-warning w-100">Add to cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
